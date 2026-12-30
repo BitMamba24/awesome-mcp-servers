@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 298,
+  "entry_count": 299,
   "updated_at": "2026-12-30",
   "entries": [
     {
@@ -4958,6 +4958,25 @@
       "stars": 0,
       "license": "MIT",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "libo-mcp",
+      "name": "Libo MCP",
+      "url": "https://libokang.com/mcp/",
+      "description": "Hosted MCP server for true solar time and traditional Chinese charts including BaZi, Zi Wei Dou Shu and Qi Men Dun Jia. Uses Streamable HTTP and OAuth.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "astrology",
+        "bazi"
+      ],
+      "github": "https://github.com/AskKumptenchen/libo-mcp",
+      "submitted_by": "AskKumptenchen",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-30",
+      "pushed_at": "2026-12-30",
+      "stars": 0
     },
     {
       "slug": "link-in-seconds-mcp",

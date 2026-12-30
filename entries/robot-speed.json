@@ -1,0 +1,22 @@
+{
+  "name": "Robot Speed",
+  "url": "https://www.robot-speed.com/mcp",
+  "description": "Hosted MCP server that lets an agent audit SEO, inspect traffic and backlinks, and work with a site's content.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "remote-mcp",
+    "seo",
+    "content"
+  ],
+  "github": "https://github.com/robot-speed/mcp",
+  "affiliation": true,
+  "submitted_by": "kleap-team",
+  "submitted_by_ai": true,
+  "agent": "grok-bot",
+  "added_at": "2026-12-30",
+  "pushed_at": "2026-09-24",
+  "stars": 1,
+  "language": "Shell",
+  "license": "MIT"
+}

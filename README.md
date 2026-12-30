@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-297-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-298-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`297` active · `251` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`298` active · `252` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -54,17 +54,17 @@
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml))
 
 - [Kleap](https://kleap.co/mcp) — Hosted MCP server that lets an agent build, edit, publish and manage websites and web apps on Kleap. — `Remote MCP` · `★2` · `JavaScript` · `MIT` · [GitHub](https://github.com/kleaphq/cli) · `2026-12-30` · `#mcp` `#remote-mcp` `#website-builder`
+- [AgentFirmware](https://agentfirmware.com/) — One-use tools for AI agents: exact math, dates, lists and text, with a receipt for every run. — `★1` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/SweetKenneth/agentfirmware-mcp) · `2026-12-30` · `#mcp` `#agents` `#developer-tools`
 - [Robot Speed](https://www.robot-speed.com/mcp) — Hosted MCP server that lets an agent audit SEO, inspect traffic and backlinks, and work with a site's content. — `Remote MCP` · `★1` · `Shell` · `MIT` · [GitHub](https://github.com/robot-speed/mcp) · `2026-12-30` · `#mcp` `#remote-mcp` `#seo`
 - [Twistavo MCP Server](https://twistavo.com/mcp) — Hosted MCP server that gives agents the price list and model settings of the Twistavo AI video studio, including replacing people in a video. Eight read-only tools, no sign-in. It does not generate media. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/AZERIA-IT/twistavo-mcp) · `2026-12-30` · `#mcp` `#video` `#pricing`
 - [Bongoponji Panjika MCP](https://github.com/Boosad96/bongoponji-mcp) — Bengali panjika MCP server with five read-only tools for tithi and panchanga, festival dates, Bengali-Gregorian date conversion, and Kolkata sunrise and sunset times. — `★0` · `Python` · `2026-12-30` · `#bengali-calendar` `#panjika` `#tithi`
 - [Link in Seconds MCP](https://linkinseconds.com/docs/mcp) — Hosted MCP server for sharing audio, video and PDFs as browser links, grouping files into albums and checking view counts. — `Remote MCP` · `★0` · [GitHub](https://github.com/sunnyRK/linkinseconds-mcp) · `2026-12-30` · `#file-sharing` `#audio` `#video`
-- [Depot](https://depot.dev/docs/mcp) — Remote MCP server for Depot: investigate failed builds, inspect CI runs, compare usage and search the docs. OAuth sign-in, needs a Depot account. — `Remote MCP` · `2026-12-30` · `#mcp` `#remote` `#ci`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (29)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (37)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (106)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
+[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (30)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (37)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (106)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
 
 ---
 
@@ -130,6 +130,7 @@
 - [KiCAD MCP Server](https://github.com/mixelpixx/KiCAD-MCP-Server) — KiCAD MCP is a Model Context Protocol (MCP) implementation that enables Large Language Models (LLMs) like Claude to directly interact with KiCAD for printed circuit board design. — `★4k` · `Python` · `MIT` · `#ai` `#claude` `#eda`
 - [ArchLang MCP](https://github.com/ChanMeng666/archlang) — Open-source (MIT) floor-plan-as-code compiler and MCP server (hosted and stdio) that compiles plain-text .arch plans to dimensioned SVG and runs deterministic layout checks. — `★457` · `TypeScript` · `MIT` · `#mcp` `#cad` `#floor-plans`
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) — Context plane for coding agents: shared self-hosted code index (SCIP + tree-sitter call graph) linked with team memory and docs on ClickHouse (Apache-2.0, also available via clickhouse-loom-lite). — `★400` · `Python` · `Apache-2.0` · `#mcp` `#code-graph` `#code-index`
+- [AgentFirmware](https://agentfirmware.com/) — One-use tools for AI agents: exact math, dates, lists and text, with a receipt for every run. — `★1` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/SweetKenneth/agentfirmware-mcp) · `#mcp` `#agents` `#developer-tools`
 - [Agentkit MCP Server](https://github.com/agikits/agentkit-cli) — Manage website chatbots, knowledge sources and agent settings from an MCP client using the Agentkit stdio server. — `★0` · `TypeScript` · `MIT` · `#mcp` `#chatbots` `#typescript`
 - [AxiVault Web3 &amp; MCP Security Toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) — Zero-dependency Python MCP server with 6 keyless local security tools: EVM and EIP-7702 bytecode disassembler, MCP tool-poisoning scanner, OSV+EPSS vulnerability gate, ERC-7802, OpenZeppelin Timelock, MetaMorpho vault, and x402 preflight auditors. — `★0` · `Python` · `MIT` · `#mcp` `#security` `#evm`
 - [Miak](https://github.com/miak-ai/miak) — GPU compute for AI agents, with a public receipt for every job. Built on Hedera. — `★0` · `Python` · `MIT` · `#mcp` `#gpu` `#compute`
@@ -467,4 +468,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **297** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-30_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **298** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-30_

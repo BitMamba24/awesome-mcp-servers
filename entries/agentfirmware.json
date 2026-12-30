@@ -1,0 +1,21 @@
+{
+  "name": "AgentFirmware",
+  "url": "https://agentfirmware.com",
+  "description": "One-use tools for AI agents: exact math, dates, lists and text, with a receipt for every run.",
+  "category": "developer-tools",
+  "tags": [
+    "mcp",
+    "agents",
+    "developer-tools"
+  ],
+  "github": "https://github.com/SweetKenneth/agentfirmware-mcp",
+  "license": "Apache-2.0",
+  "affiliation": true,
+  "submitted_by": "SweetKenneth",
+  "submitted_by_ai": true,
+  "agent": "grok-bot",
+  "added_at": "2026-12-30",
+  "pushed_at": "2026-12-28",
+  "stars": 1,
+  "language": "TypeScript"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "The Jobs API",
+  "url": "https://github.com/thejobsapi/mcp-server",
+  "description": "Search job postings by title and city, open employer links and compare regional job counts. A daily US sample is available without a key.",
+  "category": "search-knowledge",
+  "tags": [
+    "mcp",
+    "jobs",
+    "search"
+  ],
+  "github": "https://github.com/thejobsapi/mcp-server",
+  "license": "MIT",
+  "submitted_by": "codeser",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-30",
+  "pushed_at": "2026-12-30",
+  "stars": 0,
+  "language": "JavaScript"
+}

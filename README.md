@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-294-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-295-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`294` active · `248` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`295` active · `249` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -53,18 +53,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml))
 
+- [Kleap](https://kleap.co/mcp) — Hosted MCP server that lets an agent build, edit, publish and manage websites and web apps on Kleap. — `Remote MCP` · `★2` · `JavaScript` · `MIT` · [GitHub](https://github.com/kleaphq/cli) · `2026-12-30` · `#mcp` `#remote-mcp` `#website-builder`
 - [Twistavo MCP Server](https://twistavo.com/mcp) — Hosted MCP server that gives agents the price list and model settings of the Twistavo AI video studio, including replacing people in a video. Eight read-only tools, no sign-in. It does not generate media. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/AZERIA-IT/twistavo-mcp) · `2026-12-30` · `#mcp` `#video` `#pricing`
 - [Link in Seconds MCP](https://linkinseconds.com/docs/mcp) — Hosted MCP server for sharing audio, video and PDFs as browser links, grouping files into albums and checking view counts. — `Remote MCP` · `★0` · [GitHub](https://github.com/sunnyRK/linkinseconds-mcp) · `2026-12-30` · `#file-sharing` `#audio` `#video`
 - [Depot](https://depot.dev/docs/mcp) — Remote MCP server for Depot: investigate failed builds, inspect CI runs, compare usage and search the docs. OAuth sign-in, needs a Depot account. — `Remote MCP` · `2026-12-30` · `#mcp` `#remote` `#ci`
 - [TranscriptFetch](https://transcriptfetch.com/) — Hosted MCP server (https://transcriptfetch.com/mcp, OAuth or API key) that returns timestamped transcripts of YouTube, TikTok and Instagram videos and lists channels and playlists. 50 free credits at sign-up, then paid. — `Remote MCP` · `★19` · `TypeScript` · `MIT` · [GitHub](https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp) · `2026-12-29` · `#mcp` `#remote-mcp` `#transcripts`
 - [Outscraper MCP](https://github.com/outscraper/outscraper-mcp-server) — Official Outscraper server for business listing search, Google Maps places and reviews, and company data enrichment, hosted or through a local Node bridge. — `★4` · `TypeScript` · `MIT` · `2026-12-29` · `#mcp` `#business-data` `#google-maps`
-- [Clino: Swiss household employment](https://clino.ch/en/mcp) — Remote, read-only MCP server for people who employ a cleaner, nanny or carer in Switzerland: minimum wage, employer cost, net wage, contract terms and registration rules for all 26 cantons, with official sources. — `Remote MCP` · `★1` · `CC-BY-4.0` · [GitHub](https://github.com/salvador-creator/clino-mcp) · `2026-12-29` · `#mcp` `#remote` `#switzerland`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (29)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (37)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (103)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
+[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (29)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (37)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (104)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
 
 ---
 
@@ -271,6 +271,7 @@
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Zero-auth Streamable HTTP Remote MCP (https://healthvietnam.com/mcp) exposing 12 read-only WHO Asia-Pacific clinical calculator and 15-language health directory tools, plus 5 installable SKILL.md skills. — `★6` · `CC-BY-4.0` · `#mcp` `#remote-mcp` `#health`
 - [ReplyNodes MCP](https://mcp.replynodes.com/mcp) — Hosted remote MCP server (https://mcp.replynodes.com/mcp) for AI agents: web search, Markdown extraction, crawling, URL maps, brand profiles, and public Reddit, YouTube, App Store, Google Play and Hacker News research. — `Remote MCP` · `★4` · `JavaScript` · `MIT` · [GitHub](https://github.com/replynodes/replynodes-mcp) · `#mcp` `#remote-mcp` `#web-search`
 - [GSC PAP](https://mcp.gscpap.com/mcp) — Hosted MCP server for your own Google Search Console, GA4 and Bing Webmaster Tools data. Read-only Google and Bing scopes, OAuth sign-in, Streamable HTTP. Server is closed source; the plugin is MIT. — `Remote MCP` · `★2` · `MIT` · [GitHub](https://github.com/aliarifsoydas/gsc-pap-claude-plugin) · `#search-console` `#seo` `#oauth`
+- [Kleap](https://kleap.co/mcp) — Hosted MCP server that lets an agent build, edit, publish and manage websites and web apps on Kleap. — `Remote MCP` · `★2` · `JavaScript` · `MIT` · [GitHub](https://github.com/kleaphq/cli) · `#mcp` `#remote-mcp` `#website-builder`
 - [TokPortal](https://developers.tokportal.com/mcp) — Schedule posts and track results on TikTok and Instagram accounts operated by human managers. — `Remote MCP` · `★2` · `TypeScript` · `MIT` · [GitHub](https://github.com/tokportal/tokportal-mcp) · `#tiktok` `#instagram` `#social-media`
 - [ACE Music MCP](https://github.com/AceDataCloud/ACEMusicMCP) — Creates song drafts from lyrics, makes covers from owned audio assets, and retrieves original jobs by ID. The Python connector supports stdio and hosted HTTP with an Ace Data Cloud credential. Generation is metered. — `★1` · `Python` · `MIT` · [GitHub](https://github.com/AceDataCloud/AceMusicMCP) · `#mcp` `#music` `#python`
 - [BeReach](https://bereach.ai/linkedin-claude) — Describe your ideal customer in one sentence, or paste a LinkedIn post, and BeReach finds the people who match and helps you write the first message. Works on its own or inside Claude and ChatGPT through an MCP server. — `Remote MCP` · `★1` · `MIT` · [GitHub](https://github.com/bereach-ai/bereach-claude-plugin) · `#mcp` `#remote-mcp` `#oauth`
@@ -464,4 +465,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **294** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-30_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **295** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-30_

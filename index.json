@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 294,
+  "entry_count": 295,
   "updated_at": "2026-12-30",
   "entries": [
     {
@@ -3894,6 +3894,29 @@
       "pushed_at": "2026-12-25",
       "stars": 2,
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "kleap",
+      "name": "Kleap",
+      "url": "https://kleap.co/mcp",
+      "description": "Hosted MCP server that lets an agent build, edit, publish and manage websites and web apps on Kleap.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote-mcp",
+        "website-builder",
+        "hosting"
+      ],
+      "github": "https://github.com/kleaphq/cli",
+      "affiliation": true,
+      "submitted_by": "kleap-team",
+      "submitted_by_ai": true,
+      "agent": "grok-bot",
+      "added_at": "2026-12-30",
+      "pushed_at": "2026-12-29",
+      "stars": 2,
+      "language": "JavaScript",
+      "license": "MIT"
     },
     {
       "slug": "plugmcp-directory-mcp",

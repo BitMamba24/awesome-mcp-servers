@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-293-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-294-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`293` active · `247` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`294` active · `248` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -53,18 +53,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml))
 
+- [Twistavo MCP Server](https://twistavo.com/mcp) — Hosted MCP server that gives agents the price list and model settings of the Twistavo AI video studio, including replacing people in a video. Eight read-only tools, no sign-in. It does not generate media. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/AZERIA-IT/twistavo-mcp) · `2026-12-30` · `#mcp` `#video` `#pricing`
 - [Link in Seconds MCP](https://linkinseconds.com/docs/mcp) — Hosted MCP server for sharing audio, video and PDFs as browser links, grouping files into albums and checking view counts. — `Remote MCP` · `★0` · [GitHub](https://github.com/sunnyRK/linkinseconds-mcp) · `2026-12-30` · `#file-sharing` `#audio` `#video`
 - [Depot](https://depot.dev/docs/mcp) — Remote MCP server for Depot: investigate failed builds, inspect CI runs, compare usage and search the docs. OAuth sign-in, needs a Depot account. — `Remote MCP` · `2026-12-30` · `#mcp` `#remote` `#ci`
 - [TranscriptFetch](https://transcriptfetch.com/) — Hosted MCP server (https://transcriptfetch.com/mcp, OAuth or API key) that returns timestamped transcripts of YouTube, TikTok and Instagram videos and lists channels and playlists. 50 free credits at sign-up, then paid. — `Remote MCP` · `★19` · `TypeScript` · `MIT` · [GitHub](https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp) · `2026-12-29` · `#mcp` `#remote-mcp` `#transcripts`
 - [Outscraper MCP](https://github.com/outscraper/outscraper-mcp-server) — Official Outscraper server for business listing search, Google Maps places and reviews, and company data enrichment, hosted or through a local Node bridge. — `★4` · `TypeScript` · `MIT` · `2026-12-29` · `#mcp` `#business-data` `#google-maps`
 - [Clino: Swiss household employment](https://clino.ch/en/mcp) — Remote, read-only MCP server for people who employ a cleaner, nanny or carer in Switzerland: minimum wage, employer cost, net wage, contract terms and registration rules for all 26 cantons, with official sources. — `Remote MCP` · `★1` · `CC-BY-4.0` · [GitHub](https://github.com/salvador-creator/clino-mcp) · `2026-12-29` · `#mcp` `#remote` `#switzerland`
-- [EazyReader](https://eazyreader.ai/agents/setup) — Hosted MCP server that lets an agent show long Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires. Streamable HTTP, no sign-in. — `Remote MCP` · `★0` · `Python` · `MIT` · [GitHub](https://github.com/Chiadok/eazyreader) · `2026-12-29` · `#mcp` `#remote` `#markdown`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (29)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (37)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (102)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
+[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (29)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (37)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (103)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
 
 ---
 
@@ -313,6 +313,7 @@
 - [SpriteAI MCP Server](https://spriteai.io/agents) — Hosted MCP server for creating and exporting 2D game sprites, character animations, sprite sheets and tilesets with credit quotes and engine-ready metadata. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/spriteai-org/spriteai-mcp) · `#mcp` `#gamedev` `#pixel-art`
 - [Stepthrough AI Tools Directory MCP](https://github.com/rbreen983/stepthrough-mcp) — Remote MCP server (Streamable HTTP, no key) to submit an AI tool to a free, hand-reviewed directory, check listing status, and find launch directories, grants and listing copy for makers. — `★0` · `TypeScript` · `MIT` · `#mcp` `#directory` `#ai-tools`
 - [SwapRail](https://github.com/idioma/swaprail) — Non-custodial best-price EVM token swap MCP server (Streamable HTTP and stdio) across 10 chains via KyberSwap aggregator; quotes, ready-to-sign calldata, ERC-20 approvals, and optional TxGuard safety precheck with no API key. — `★0` · `JavaScript` · `MIT` · `#mcp` `#remote-mcp` `#defi`
+- [Twistavo MCP Server](https://twistavo.com/mcp) — Hosted MCP server that gives agents the price list and model settings of the Twistavo AI video studio, including replacing people in a video. Eight read-only tools, no sign-in. It does not generate media. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/AZERIA-IT/twistavo-mcp) · `#mcp` `#video` `#pricing`
 - [TxGuard](https://github.com/idioma/txguard) — Pre-sign Web3 security firewall for AI agents on 10 EVM chains and Solana, via remote MCP (15 tools), A2A and HTTP; simulates transactions, detects honeypots and checks EIP-712 signatures before signing. — `★0` · `JavaScript` · `MIT` · `#mcp` `#remote-mcp` `#security`
 - [Unhidea Research MCP](https://unhidea.com/en/mcp) — Strictly read-only remote Streamable HTTP MCP v2.0 server (https://mcp.unhidea.com/mcp) with 11 tools and 8 prompts for institutional research commentary, multi-bank briefings, live market flash, calendars, Congress trades, and SPX options risk. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/lijiumixin/unhidea-research-mcp) · `#mcp` `#remote-mcp` `#oauth`
 - [Veselo MCP](https://veselo.ai/connect) — Hosted Streamable HTTP MCP server (OAuth 2.1, ai.veselo/mcp) exposing 13 tools across 205 AI models for video, image, speech, music, transcription, reranking, and chat. — `Remote MCP` · `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/KOLAYDER69/veselo-ai) · `#mcp` `#remote-mcp` `#multimodal`
@@ -463,4 +464,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **293** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-30_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **294** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-30_

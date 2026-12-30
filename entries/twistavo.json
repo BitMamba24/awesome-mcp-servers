@@ -11,6 +11,11 @@
   ],
   "github": "https://github.com/AZERIA-IT/twistavo-mcp",
   "affiliation": true,
+  "submitted_by": "AZERIA-IT",
   "submitted_by_ai": true,
-  "agent": "claude-code"
+  "agent": "claude-code",
+  "added_at": "2026-12-30",
+  "pushed_at": "2026-12-30",
+  "stars": 0,
+  "license": "MIT"
 }

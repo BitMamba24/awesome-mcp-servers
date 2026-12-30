@@ -1,0 +1,16 @@
+{
+  "name": "Twistavo MCP Server",
+  "url": "https://twistavo.com/mcp",
+  "description": "Hosted MCP server that gives agents the price list and model settings of the Twistavo AI video studio, including replacing people in a video. Eight read-only tools, no sign-in. It does not generate media.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "video",
+    "pricing",
+    "read-only"
+  ],
+  "github": "https://github.com/AZERIA-IT/twistavo-mcp",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}

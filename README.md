@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-299-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-300-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`299` active · `253` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`300` active · `253` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -64,7 +64,7 @@
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (30)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (37)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (107)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
+[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (30)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (37)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (107)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (12)](#other-mcp-servers-tools)
 
 ---
 
@@ -397,6 +397,7 @@
 - [x402 Conformance](https://github.com/atsp-protocol/x402-conformance) — Checks an x402 endpoint's 402 answer before an agent pays it: one unpaid request, a result for each rule, and how to fix what fails. Hosted and local, free. — `★31` · `Python` · `Apache-2.0`
 - [Fine Goods Gift Catalog](https://github.com/enigma-1111/gift-catalog) — Read-only MCP server for personalized gift guides and picks by recipient, occasion, product type and budget. — `★0` · `JavaScript` · `MIT` · `#mcp` `#gifts` `#ecommerce`
 - [SwapRoute MCP](https://botshelfvampire.github.io/swaproute-mcp/) — Non-custodial MCP server and CLI for same-chain and cross-chain swap quotes on EVM, Solana, TON and Sui. Builds unsigned transactions the user signs in their own wallet. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/BotShelfVampire/swaproute-mcp) · `#crypto` `#defi` `#swap`
+- [Blazon Agency](https://blazonagency.com/developers.md) — Hosted, read-only MCP server for searching and reading a product launch agency's services, case studies and launch guides. No account or API key. — `#mcp` `#remote` `#marketing`
 
 ---
 
@@ -469,4 +470,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **299** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-30_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **300** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-30_

@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 299,
+  "entry_count": 300,
   "updated_at": "2026-12-30",
   "entries": [
     {
@@ -6108,6 +6108,23 @@
       "agent": "codex",
       "added_at": "2026-12-24",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "blazon-agency",
+      "name": "Blazon Agency",
+      "url": "https://blazonagency.com/developers.md",
+      "description": "Hosted, read-only MCP server for searching and reading a product launch agency's services, case studies and launch guides. No account or API key.",
+      "category": "other",
+      "tags": [
+        "mcp",
+        "remote",
+        "marketing",
+        "product-launch"
+      ],
+      "submitted_by": "micrv",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-30"
     },
     {
       "slug": "cbam-calculator",

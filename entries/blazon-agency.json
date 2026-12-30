@@ -1,0 +1,16 @@
+{
+  "name": "Blazon Agency",
+  "url": "https://blazonagency.com/developers.md",
+  "description": "Hosted, read-only MCP server for searching and reading a product launch agency's services, case studies and launch guides. No account or API key.",
+  "category": "other",
+  "tags": [
+    "mcp",
+    "remote",
+    "marketing",
+    "product-launch"
+  ],
+  "submitted_by": "micrv",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-30"
+}

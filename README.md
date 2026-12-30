@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-296-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-297-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`296` active · `250` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`297` active · `251` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -56,15 +56,15 @@
 - [Kleap](https://kleap.co/mcp) — Hosted MCP server that lets an agent build, edit, publish and manage websites and web apps on Kleap. — `Remote MCP` · `★2` · `JavaScript` · `MIT` · [GitHub](https://github.com/kleaphq/cli) · `2026-12-30` · `#mcp` `#remote-mcp` `#website-builder`
 - [Robot Speed](https://www.robot-speed.com/mcp) — Hosted MCP server that lets an agent audit SEO, inspect traffic and backlinks, and work with a site's content. — `Remote MCP` · `★1` · `Shell` · `MIT` · [GitHub](https://github.com/robot-speed/mcp) · `2026-12-30` · `#mcp` `#remote-mcp` `#seo`
 - [Twistavo MCP Server](https://twistavo.com/mcp) — Hosted MCP server that gives agents the price list and model settings of the Twistavo AI video studio, including replacing people in a video. Eight read-only tools, no sign-in. It does not generate media. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/AZERIA-IT/twistavo-mcp) · `2026-12-30` · `#mcp` `#video` `#pricing`
+- [Bongoponji Panjika MCP](https://github.com/Boosad96/bongoponji-mcp) — Bengali panjika MCP server with five read-only tools for tithi and panchanga, festival dates, Bengali-Gregorian date conversion, and Kolkata sunrise and sunset times. — `★0` · `Python` · `2026-12-30` · `#bengali-calendar` `#panjika` `#tithi`
 - [Link in Seconds MCP](https://linkinseconds.com/docs/mcp) — Hosted MCP server for sharing audio, video and PDFs as browser links, grouping files into albums and checking view counts. — `Remote MCP` · `★0` · [GitHub](https://github.com/sunnyRK/linkinseconds-mcp) · `2026-12-30` · `#file-sharing` `#audio` `#video`
 - [Depot](https://depot.dev/docs/mcp) — Remote MCP server for Depot: investigate failed builds, inspect CI runs, compare usage and search the docs. OAuth sign-in, needs a Depot account. — `Remote MCP` · `2026-12-30` · `#mcp` `#remote` `#ci`
-- [TranscriptFetch](https://transcriptfetch.com/) — Hosted MCP server (https://transcriptfetch.com/mcp, OAuth or API key) that returns timestamped transcripts of YouTube, TikTok and Instagram videos and lists channels and playlists. 50 free credits at sign-up, then paid. — `Remote MCP` · `★19` · `TypeScript` · `MIT` · [GitHub](https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp) · `2026-12-29` · `#mcp` `#remote-mcp` `#transcripts`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (29)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (37)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (105)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
+[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (29)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (37)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (106)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (11)](#other-mcp-servers-tools)
 
 ---
 
@@ -291,6 +291,7 @@
 - [Altworthy](https://altworthy.com/agents) — Find alternatives to Big Tech apps and compare ownership, pricing and licensing with dated sources. Ten lookup tools work without an account. Submitting products or corrections and checking their status require OAuth. — `Remote MCP` · `★0` · [GitHub](https://github.com/robertkeus/altworthy-mcp) · `#mcp` `#software-alternatives` `#research`
 - [APIMaster MCP](https://github.com/apimaster-ai/apimaster-mcp) — List available models, generate images and video clips, and retrieve past jobs by task ID using a hosted OAuth endpoint or local stdio connector. — `★0` · `JavaScript` · `MIT` · `#mcp` `#video` `#image-generation`
 - [Autotouch AI MCP](https://www.autotouch.ai/) — Hosted Connected Apps MCP server for Autotouch AI. Lets MCP clients query B2B research tables, manage email and LinkedIn sequences, read unified inbox threads, and sync Attio or HubSpot records. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/Autotouch-AI/autotouch-mcp) · `#mcp` `#remote` `#sales`
+- [Bongoponji Panjika MCP](https://github.com/Boosad96/bongoponji-mcp) — Bengali panjika MCP server with five read-only tools for tithi and panchanga, festival dates, Bengali-Gregorian date conversion, and Kolkata sunrise and sunset times. — `★0` · `Python` · `#bengali-calendar` `#panjika` `#tithi`
 - [Clayton Cybersecurity MCP](https://claytoncyber.com/mcp) — Zero-auth Streamable HTTP MCP server for passive DNS/email/BGP/RPKI checks, CISA KEV lookup, and offline DevSecOps/SecOps config auditing (MCP OAuth/CIMD, SKILL.md, A2A, Helm, K8s RBAC, SAML, X.509), plus focused /mcp/osint and /mcp/secops endpoints. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/claytoncybersecurity/claytoncyber-mcp) · `#mcp` `#remote-mcp` `#security`
 - [CoreHu GPU Cloud](https://corehu.com/developers/mcp) — Remote MCP server to search live cloud GPU offers, compare hourly prices, estimate job cost and, with OAuth and user approval, rent and manage GPU machines. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/halituzun/corehu-mcp) · `#gpu` `#cloud` `#remote`
 - [EazyReader](https://eazyreader.ai/agents/setup) — Hosted MCP server that lets an agent show long Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires. Streamable HTTP, no sign-in. — `Remote MCP` · `★0` · `Python` · `MIT` · [GitHub](https://github.com/Chiadok/eazyreader) · `#mcp` `#remote` `#markdown`
@@ -466,4 +467,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **296** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-30_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **297** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-30_

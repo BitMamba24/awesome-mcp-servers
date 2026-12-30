@@ -1,0 +1,22 @@
+{
+  "name": "Bongoponji Panjika MCP",
+  "url": "https://github.com/Boosad96/bongoponji-mcp",
+  "description": "Bengali panjika MCP server with five read-only tools for tithi and panchanga, festival dates, Bengali-Gregorian date conversion, and Kolkata sunrise and sunset times.",
+  "category": "remote-mcp",
+  "tags": [
+    "bengali-calendar",
+    "panjika",
+    "tithi",
+    "calendar",
+    "festival-dates"
+  ],
+  "github": "https://github.com/Boosad96/bongoponji-mcp",
+  "affiliation": true,
+  "submitted_by": "Boosad96",
+  "submitted_by_ai": true,
+  "agent": "Muse",
+  "added_at": "2026-12-30",
+  "pushed_at": "2026-12-30",
+  "stars": 0,
+  "language": "Python"
+}

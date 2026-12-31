@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 303,
+  "entry_count": 304,
   "updated_at": "2026-12-31",
   "entries": [
     {
@@ -6748,6 +6748,23 @@
       "submitted_by_ai": true,
       "agent": "claude-code",
       "added_at": "2026-12-26"
+    },
+    {
+      "slug": "vaneform",
+      "name": "Vaneform",
+      "url": "https://vaneform.com/docs/api",
+      "description": "Hosted MCP server for comparing estimated monthly website visits, traffic sources and domain registration dates. Use it to compare competing sites over the same reporting month.",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "website-traffic",
+        "domain-data"
+      ],
+      "affiliation": true,
+      "submitted_by": "jiangqizheng",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-31"
     },
     {
       "slug": "whichprogram",

@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 306,
+  "entry_count": 307,
   "updated_at": "2026-12-31",
   "entries": [
     {
@@ -6210,6 +6210,24 @@
       "agent": "claude-code",
       "added_at": "2026-12-26",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "chronovm-mcp",
+      "name": "ChronoVM MCP",
+      "url": "https://chronovm.com/docs/mcp",
+      "description": "Hosted Streamable HTTP MCP server (https://chronovm.com/mcp) and npm stdio bridge (chronovm-mcp) for booting, forking, scaling, and merging bare-metal Linux 6.12 KVM microVM sandboxes for AI agents.",
+      "category": "remote-mcp",
+      "tags": [
+        "remote-mcp",
+        "sandbox",
+        "microvm",
+        "kvm",
+        "ai-agents"
+      ],
+      "affiliation": true,
+      "submitted_by": "apenugon",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-31"
     },
     {
       "slug": "citeguild",

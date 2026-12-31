@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-306-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-307-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`306` active · `256` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`307` active · `256` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -55,16 +55,16 @@
 
 - [Cross-Border Master Data Preflight (Free Check)](https://github.com/Airea2026/cross-border-rulebook-free) — Offline LEI, USCC, EORI, IBAN, BIC, EIN, ABN, GSTIN &amp; CNPJ check-digit validator via MCP stdio. — `★1` · `JavaScript` · `MIT` · `2026-12-31` · `#mcp-server` `#mcp` `#stdio`
 - [VelocityBids Benchmarks](https://github.com/deep-velocity/velocitybids-benchmarks-mcp) — Look up US public bid response windows, state DOT bid tab links and historical pay item prices from local CSV files. — `★0` · `TypeScript` · `MIT` · `2026-12-31` · `#procurement` `#open-data` `#typescript`
+- [ChronoVM MCP](https://chronovm.com/docs/mcp) — Hosted Streamable HTTP MCP server (https://chronovm.com/mcp) and npm stdio bridge (chronovm-mcp) for booting, forking, scaling, and merging bare-metal Linux 6.12 KVM microVM sandboxes for AI agents. — `Remote MCP` · `2026-12-31` · `#remote-mcp` `#sandbox` `#microvm`
 - [Shelf Travel](https://tripshelf.pages.dev/connect/?lang=en) — Free read-only trip planning MCP server, no sign-in. Day-by-day courses for South Korea and 21 countries, booking links, duty-free rules. Endpoint: https://tripshelf.pages.dev/mcp/all — `Remote MCP` · `2026-12-31` · `#travel` `#remote-mcp` `#streamable-http`
 - [UpvotePulse](https://upvotepulse.com/mcp/) — Read-only MCP server for public Reddit data. Search for recent mentions, inspect subreddit posts and read the comments on a specific discussion. Requires an UpvotePulse API key. — `Remote MCP` · `2026-12-31` · `#mcp` `#reddit` `#research`
 - [Vaneform](https://vaneform.com/docs/api) — Hosted MCP server for comparing estimated monthly website visits, traffic sources and domain registration dates. Use it to compare competing sites over the same reporting month. — `Remote MCP` · `2026-12-31` · `#mcp` `#website-traffic` `#domain-data`
-- [Kleap](https://kleap.co/mcp) — Hosted MCP server that lets an agent build, edit, publish and manage websites and web apps on Kleap. — `Remote MCP` · `★2` · `JavaScript` · `MIT` · [GitHub](https://github.com/kleaphq/cli) · `2026-12-30` · `#mcp` `#remote-mcp` `#website-builder`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (31)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (39)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (110)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (12)](#other-mcp-servers-tools)
+[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (31)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (39)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (111)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (12)](#other-mcp-servers-tools)
 
 ---
 
@@ -336,6 +336,7 @@
 - [Baywick Property Market](https://www.baywick.co.uk/developers/mcp/) — Remote Streamable HTTP MCP server (https://www.baywick.co.uk/mcp/) for UK property research in England and Wales: recorded sale prices by postcode district, budget checks and resale data. No key, read-only. — `Remote MCP` · `#mcp` `#property` `#uk`
 - [Bitpont MCP](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) — Hosted MCP server for comparing DeFi lending rates, modeling yield after costs and checking swap and bridge quotes, with separate tools for preparing and submitting signed transactions. — `Remote MCP` · `#defi` `#lending` `#ethereum`
 - [CBAM Calculator](https://customs-invoice.com/mcp/help) — Calculates what the EU Carbon Border Adjustment Mechanism (CBAM) adds to an import of steel, aluminium, cement, fertilisers, hydrogen or electricity, in euro, from the CN code, origin, tonnes and date, and says what an importer has to file and when. — `Remote MCP` · `#cbam` `#customs` `#eu`
+- [ChronoVM MCP](https://chronovm.com/docs/mcp) — Hosted Streamable HTTP MCP server (https://chronovm.com/mcp) and npm stdio bridge (chronovm-mcp) for booting, forking, scaling, and merging bare-metal Linux 6.12 KVM microVM sandboxes for AI agents. — `Remote MCP` · `#remote-mcp` `#sandbox` `#microvm`
 - [Claude Certification Practice MCP](https://szymonpaluch.com/mcp) — Ask for an unofficial Claude practice question by topic, exclude questions you have seen and look up related articles. Szymon Paluch hosts the server without an API key. — `Remote MCP` · `#mcp` `#education` `#practice`
 - [CorpusIQ](https://corpusiq.io/mcp) — Remote MCP server that answers business questions from connected tools including QuickBooks, Stripe, HubSpot, and Google Analytics, with source citations. — `Remote MCP` · `#mcp` `#remote-mcp` `#business-data`
 - [FirstSales MCP Server](https://firstsales.io/developers) — Hosted MCP server for cold email work: checks email addresses, DNS records and email copy without an API key. A separate OAuth server covers a user's own FirstSales account. — `Remote MCP` · `#mcp` `#email` `#sales`
@@ -476,4 +477,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **306** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **307** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_

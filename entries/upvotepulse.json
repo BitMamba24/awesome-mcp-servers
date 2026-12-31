@@ -1,0 +1,16 @@
+{
+  "name": "UpvotePulse",
+  "url": "https://upvotepulse.com/mcp/",
+  "description": "Read-only MCP server for public Reddit data. Search for recent mentions, inspect subreddit posts and read the comments on a specific discussion. Requires an UpvotePulse API key.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "reddit",
+    "research"
+  ],
+  "affiliation": true,
+  "submitted_by": "jiangqizheng",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-31"
+}

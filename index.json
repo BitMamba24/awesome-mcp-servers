@@ -121,8 +121,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 301,
-  "updated_at": "2026-12-30",
+  "entry_count": 302,
+  "updated_at": "2026-12-31",
   "entries": [
     {
       "slug": "n8n",
@@ -5823,6 +5823,28 @@
       "pushed_at": "2026-12-13",
       "stars": 0,
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "velocitybids-benchmarks",
+      "name": "VelocityBids Benchmarks",
+      "url": "https://github.com/deep-velocity/velocitybids-benchmarks-mcp",
+      "description": "Look up US public bid response windows, state DOT bid tab links and historical pay item prices from local CSV files.",
+      "category": "search-knowledge",
+      "tags": [
+        "procurement",
+        "open-data",
+        "typescript"
+      ],
+      "github": "https://github.com/deep-velocity/velocitybids-benchmarks-mcp",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "coltonheil",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-31",
+      "pushed_at": "2026-12-30",
+      "stars": 0,
+      "language": "TypeScript"
     },
     {
       "slug": "veselo-mcp",

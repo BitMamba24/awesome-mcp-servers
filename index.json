@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 302,
+  "entry_count": 303,
   "updated_at": "2026-12-31",
   "entries": [
     {
@@ -4127,6 +4127,28 @@
       "stars": 1,
       "language": "TypeScript",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "cross-border-master-data-preflight-free-check",
+      "name": "Cross-Border Master Data Preflight (Free Check)",
+      "url": "https://github.com/Airea2026/cross-border-rulebook-free",
+      "description": "Offline LEI, USCC, EORI, IBAN, BIC, EIN, ABN, GSTIN & CNPJ check-digit validator via MCP stdio.",
+      "category": "developer-tools",
+      "tags": [
+        "mcp-server",
+        "mcp",
+        "stdio",
+        "offline"
+      ],
+      "github": "https://github.com/Airea2026/cross-border-rulebook-free",
+      "license": "MIT",
+      "submitted_by": "Airea2026",
+      "submitted_by_ai": true,
+      "agent": "workbuddy",
+      "added_at": "2026-12-31",
+      "pushed_at": "2026-12-31",
+      "stars": 1,
+      "language": "JavaScript"
     },
     {
       "slug": "domain-deliverability-checker-mcp",

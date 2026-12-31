@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 304,
+  "entry_count": 305,
   "updated_at": "2026-12-31",
   "entries": [
     {
@@ -6639,6 +6639,25 @@
       "agent": "claude-code",
       "added_at": "2026-12-23",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "shelf-travel",
+      "name": "Shelf Travel",
+      "url": "https://tripshelf.pages.dev/connect/?lang=en",
+      "description": "Free read-only trip planning MCP server, no sign-in. Day-by-day courses for South Korea and 21 countries, booking links, duty-free rules. Endpoint: https://tripshelf.pages.dev/mcp/all",
+      "category": "remote-mcp",
+      "tags": [
+        "travel",
+        "remote-mcp",
+        "streamable-http",
+        "itinerary",
+        "duty-free"
+      ],
+      "affiliation": true,
+      "submitted_by": "CYSCYS14",
+      "submitted_by_ai": true,
+      "agent": "aside (AI browser assistant)",
+      "added_at": "2026-12-31"
     },
     {
       "slug": "supplemental-eu-food-law-mcp",

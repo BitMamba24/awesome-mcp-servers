@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-304-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-305-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`304` active · `256` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`305` active · `256` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -55,16 +55,16 @@
 
 - [Cross-Border Master Data Preflight (Free Check)](https://github.com/Airea2026/cross-border-rulebook-free) — Offline LEI, USCC, EORI, IBAN, BIC, EIN, ABN, GSTIN &amp; CNPJ check-digit validator via MCP stdio. — `★1` · `JavaScript` · `MIT` · `2026-12-31` · `#mcp-server` `#mcp` `#stdio`
 - [VelocityBids Benchmarks](https://github.com/deep-velocity/velocitybids-benchmarks-mcp) — Look up US public bid response windows, state DOT bid tab links and historical pay item prices from local CSV files. — `★0` · `TypeScript` · `MIT` · `2026-12-31` · `#procurement` `#open-data` `#typescript`
+- [Shelf Travel](https://tripshelf.pages.dev/connect/?lang=en) — Free read-only trip planning MCP server, no sign-in. Day-by-day courses for South Korea and 21 countries, booking links, duty-free rules. Endpoint: https://tripshelf.pages.dev/mcp/all — `Remote MCP` · `2026-12-31` · `#travel` `#remote-mcp` `#streamable-http`
 - [Vaneform](https://vaneform.com/docs/api) — Hosted MCP server for comparing estimated monthly website visits, traffic sources and domain registration dates. Use it to compare competing sites over the same reporting month. — `Remote MCP` · `2026-12-31` · `#mcp` `#website-traffic` `#domain-data`
 - [Kleap](https://kleap.co/mcp) — Hosted MCP server that lets an agent build, edit, publish and manage websites and web apps on Kleap. — `Remote MCP` · `★2` · `JavaScript` · `MIT` · [GitHub](https://github.com/kleaphq/cli) · `2026-12-30` · `#mcp` `#remote-mcp` `#website-builder`
 - [AgentFirmware](https://agentfirmware.com/) — One-use tools for AI agents: exact math, dates, lists and text, with a receipt for every run. — `★1` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/SweetKenneth/agentfirmware-mcp) · `2026-12-30` · `#mcp` `#agents` `#developer-tools`
-- [Robot Speed](https://www.robot-speed.com/mcp) — Hosted MCP server that lets an agent audit SEO, inspect traffic and backlinks, and work with a site's content. — `Remote MCP` · `★1` · `Shell` · `MIT` · [GitHub](https://github.com/robot-speed/mcp) · `2026-12-30` · `#mcp` `#remote-mcp` `#seo`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (31)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (39)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (108)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (12)](#other-mcp-servers-tools)
+[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (31)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (39)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (109)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (12)](#other-mcp-servers-tools)
 
 ---
 
@@ -352,6 +352,7 @@
 - [Overchat](https://overchat.ai/mcp) — Hosted MCP server for generating and editing images and videos with 60 AI models over Streamable HTTP, with OAuth 2.1 or an API key. — `Remote MCP` · `#mcp` `#remote` `#image-generation`
 - [Peeve](https://docs.peeve.ai/mcp/overview) — Remote MCP server for Peeve, an AI customer support agent that replaces your help desk or syncs with Zendesk, Freshdesk or Intercom, letting an assistant work in Peeve as the signed-in user. — `Remote MCP` · `#mcp` `#remote` `#customer-support`
 - [RedCopilot](https://redcopilot.certifiedkarma.com/reddit-mcp/) — Hosted read-only Reddit MCP server (https://api.certifiedkarma.com/mcp, OAuth 2.1) with trending posts, keyword thread search, subreddit activity and subreddit discovery. MCP needs a paid plan. — `Remote MCP` · `Proprietary` · `#mcp` `#remote-mcp` `#reddit`
+- [Shelf Travel](https://tripshelf.pages.dev/connect/?lang=en) — Free read-only trip planning MCP server, no sign-in. Day-by-day courses for South Korea and 21 countries, booking links, duty-free rules. Endpoint: https://tripshelf.pages.dev/mcp/all — `Remote MCP` · `#travel` `#remote-mcp` `#streamable-http`
 - [Supplemental EU Food Law MCP](https://mcp.supplemental.pl/mcp) — Remote MCP server for EU food law: health claims register, novel food status, GIS notification steps in Poland and nutrition calculation. — `Remote MCP` · `#mcp` `#food-law` `#eu-law`
 - [Supplemental Legal MCP](https://mcp.supplemental.pl/mcp-legal) — Remote MCP server for Polish and EU law: act search and text, citation verification and case law from Sejm ELI, EUR-Lex and SAOS. — `Remote MCP` · `#mcp` `#legal` `#eu-law`
 - [Tapipop Arcade MCP](https://tapipop.com/mcp) — Stateless Streamable HTTP MCP server for validating, sandboxing, and publishing single-file HTML5 micro-games directly from Claude Code, Cursor, or Codex to Tapipop Arcade. — `Remote MCP` · `#mcp` `#remote-mcp` `#html5`
@@ -474,4 +475,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **304** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **305** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_

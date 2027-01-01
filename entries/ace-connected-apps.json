@@ -10,6 +10,8 @@
     "automation"
   ],
   "affiliation": true,
+  "submitted_by": "mthburnsbarber-web",
   "submitted_by_ai": true,
-  "agent": "claude-code"
+  "agent": "claude-code",
+  "added_at": "2027-01-01"
 }

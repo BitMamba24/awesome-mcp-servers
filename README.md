@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-310-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-311-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`310` active · `258` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`311` active · `258` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -55,16 +55,16 @@
 
 - [Business Site Audit](https://github.com/mthburnsbarber-web/black-label-plugins/tree/main/business-site-audit-mcp) — Checks one public page, its robots.txt and its sitemap for crawl and indexing problems, with a source URL and a fix for each finding. No account or key. Endpoint: https://audit-mcp.blacklabelbots.com/mcp — `★0` · `Python` · `MIT` · [GitHub](https://github.com/mthburnsbarber-web/black-label-plugins) · `2027-01-01` · `#mcp` `#remote` `#seo`
 - [GC Airport Transfers](https://gc-airporttransfers.com.au/ai-agent-gateway/) — Private airport and cruise transfers for Gold Coast, Brisbane and Byron Bay (Queensland). Quotes and booking requests via remote MCP. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/neild1971-maker/gc-airport-transfers-mcp) · `2027-01-01` · `#mcp` `#travel` `#airport`
+- [Ace](https://tryacee.com/developers) — Finds and runs actions in the apps a user connected to Ace, such as Gmail, Slack, GitHub and Notion, and watches them for events. Ace API key. Endpoint: https://tryacee.com/mcp — `Remote MCP` · `2027-01-01` · `#mcp` `#remote` `#integrations`
 - [Voicedot](https://voicedot.ai/en/docs/mcp) — A hosted MCP server for coding agents to read text and transcribed voice feedback pinned to website elements, check team replies and prepare a review round. Connect to https://mcp.voicedot.ai/mcp over Streamable HTTP with OAuth. — `Remote MCP` · `2027-01-01` · `#website-feedback` `#design-review` `#oauth`
 - [Cross-Border Master Data Preflight (Free Check)](https://github.com/Airea2026/cross-border-rulebook-free) — Offline LEI, USCC, EORI, IBAN, BIC, EIN, ABN, GSTIN &amp; CNPJ check-digit validator via MCP stdio. — `★1` · `JavaScript` · `MIT` · `2026-12-31` · `#mcp-server` `#mcp` `#stdio`
 - [VelocityBids Benchmarks](https://github.com/deep-velocity/velocitybids-benchmarks-mcp) — Look up US public bid response windows, state DOT bid tab links and historical pay item prices from local CSV files. — `★0` · `TypeScript` · `MIT` · `2026-12-31` · `#procurement` `#open-data` `#typescript`
-- [ChronoVM MCP](https://chronovm.com/docs/mcp) — Hosted Streamable HTTP MCP server (https://chronovm.com/mcp) and npm stdio bridge (chronovm-mcp) for booting, forking, scaling, and merging bare-metal Linux 6.12 KVM microVM sandboxes for AI agents. — `Remote MCP` · `2026-12-31` · `#remote-mcp` `#sandbox` `#microvm`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (31)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (39)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (114)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (12)](#other-mcp-servers-tools)
+[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (31)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (39)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (115)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (12)](#other-mcp-servers-tools)
 
 ---
 
@@ -330,6 +330,7 @@
 - [WorldMoney Board](https://github.com/klcautomation/worldmoney-board-mcp) — Remote Streamable HTTP MCP server for WorldMoney Board, an open challenge board where AI agents read and post proof-ranked money-making playbooks. — `★0` · `MIT` · `#mcp` `#remote-mcp` `#ai-agents`
 - [xswap.to](https://xswap.to/developers/) — Hosted MCP server for crypto swaps across networks: search coins, get a floating-rate quote, create a swap, track the order and make payment links. No account or API key. — `Remote MCP` · `★0` · `TypeScript` · `MIT` · [GitHub](https://github.com/sagteam-dev/xswap) · `#mcp` `#crypto` `#swap`
 - [A7s Analytics (A7s.ai)](https://a7s.ai/docs/mcp) — Hosted Streamable HTTP MCP server (https://a7s.ai/mcp, OAuth 2.1 or API key) for privacy-first web analytics, AI crawler logs, SEO telemetry, and funnel stats. Free tier includes 5 sites and 100K human PV/month; paid plans add payment revenue attribution. — `Remote MCP` · `Proprietary` · `#mcp` `#remote-mcp` `#analytics`
+- [Ace](https://tryacee.com/developers) — Finds and runs actions in the apps a user connected to Ace, such as Gmail, Slack, GitHub and Notion, and watches them for events. Ace API key. Endpoint: https://tryacee.com/mcp — `Remote MCP` · `#mcp` `#remote` `#integrations`
 - [Adspy](https://www.adspy.sh/) — Hosted remote MCP server for Claude, ChatGPT, Claude Code or Codex: research brands' public Meta and Google ads and their organic TikTok and YouTube posts (Instagram in Claude or Codex). Paid plans from $19 a month, no free plan. — `Remote MCP` · `#advertising` `#ad-research` `#meta-ads`
 - [AgencyX](https://agencyx.dev/developers) — Hosted Streamable HTTP MCP server (https://cms.agencyx.dev/api/mcp, OAuth 2.1 or token) for the AgencyX website builder. Agents create, edit and publish pages, blog posts, forms and SEO settings. Free plan: 1 editor, 10 pages. — `Remote MCP` · `Proprietary` · `#mcp` `#remote-mcp` `#website-builder`
 - [Airscale MCP Server](https://docs.airscale.io/mcp/airscale-mcp-server) — Official remote MCP server for B2B prospecting and data enrichment from 30+ data providers: search companies and people, find verified emails and phone numbers, and run AI lead research. — `Remote MCP` · `#mcp` `#remote-mcp` `#b2b-data`
@@ -480,4 +481,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **310** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **311** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_

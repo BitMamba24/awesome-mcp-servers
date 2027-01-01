@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 310,
+  "entry_count": 311,
   "updated_at": "2027-01-01",
   "entries": [
     {
@@ -6043,6 +6043,24 @@
       "agent": "antigravity",
       "added_at": "2026-12-23",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "ace-connected-apps",
+      "name": "Ace",
+      "url": "https://tryacee.com/developers",
+      "description": "Finds and runs actions in the apps a user connected to Ace, such as Gmail, Slack, GitHub and Notion, and watches them for events. Ace API key. Endpoint: https://tryacee.com/mcp",
+      "category": "remote-mcp",
+      "tags": [
+        "mcp",
+        "remote",
+        "integrations",
+        "automation"
+      ],
+      "affiliation": true,
+      "submitted_by": "mthburnsbarber-web",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2027-01-01"
     },
     {
       "slug": "adspy",

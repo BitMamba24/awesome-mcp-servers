@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-311-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-312-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`311` active · `258` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`312` active · `259` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -55,16 +55,16 @@
 
 - [Business Site Audit](https://github.com/mthburnsbarber-web/black-label-plugins/tree/main/business-site-audit-mcp) — Checks one public page, its robots.txt and its sitemap for crawl and indexing problems, with a source URL and a fix for each finding. No account or key. Endpoint: https://audit-mcp.blacklabelbots.com/mcp — `★0` · `Python` · `MIT` · [GitHub](https://github.com/mthburnsbarber-web/black-label-plugins) · `2027-01-01` · `#mcp` `#remote` `#seo`
 - [GC Airport Transfers](https://gc-airporttransfers.com.au/ai-agent-gateway/) — Private airport and cruise transfers for Gold Coast, Brisbane and Byron Bay (Queensland). Quotes and booking requests via remote MCP. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/neild1971-maker/gc-airport-transfers-mcp) · `2027-01-01` · `#mcp` `#travel` `#airport`
+- [Kunavo MCP](https://github.com/cooldk/kunavo-mcp) — List models and prices, submit image or video jobs, poll tasks by ID and inspect per-key usage over stdio or Streamable HTTP. Requires a Kunavo API key. Generation uses prepaid credit. — `★0` · `TypeScript` · `MIT` · `2027-01-01` · `#mcp` `#media` `#video`
 - [Ace](https://tryacee.com/developers) — Finds and runs actions in the apps a user connected to Ace, such as Gmail, Slack, GitHub and Notion, and watches them for events. Ace API key. Endpoint: https://tryacee.com/mcp — `Remote MCP` · `2027-01-01` · `#mcp` `#remote` `#integrations`
 - [Voicedot](https://voicedot.ai/en/docs/mcp) — A hosted MCP server for coding agents to read text and transcribed voice feedback pinned to website elements, check team replies and prepare a review round. Connect to https://mcp.voicedot.ai/mcp over Streamable HTTP with OAuth. — `Remote MCP` · `2027-01-01` · `#website-feedback` `#design-review` `#oauth`
 - [Cross-Border Master Data Preflight (Free Check)](https://github.com/Airea2026/cross-border-rulebook-free) — Offline LEI, USCC, EORI, IBAN, BIC, EIN, ABN, GSTIN &amp; CNPJ check-digit validator via MCP stdio. — `★1` · `JavaScript` · `MIT` · `2026-12-31` · `#mcp-server` `#mcp` `#stdio`
-- [VelocityBids Benchmarks](https://github.com/deep-velocity/velocitybids-benchmarks-mcp) — Look up US public bid response windows, state DOT bid tab links and historical pay item prices from local CSV files. — `★0` · `TypeScript` · `MIT` · `2026-12-31` · `#procurement` `#open-data` `#typescript`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (31)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (39)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (115)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (12)](#other-mcp-servers-tools)
+[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (32)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (39)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (115)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (12)](#other-mcp-servers-tools)
 
 ---
 
@@ -134,6 +134,7 @@
 - [Cross-Border Master Data Preflight (Free Check)](https://github.com/Airea2026/cross-border-rulebook-free) — Offline LEI, USCC, EORI, IBAN, BIC, EIN, ABN, GSTIN &amp; CNPJ check-digit validator via MCP stdio. — `★1` · `JavaScript` · `MIT` · `#mcp-server` `#mcp` `#stdio`
 - [Agentkit MCP Server](https://github.com/agikits/agentkit-cli) — Manage website chatbots, knowledge sources and agent settings from an MCP client using the Agentkit stdio server. — `★0` · `TypeScript` · `MIT` · `#mcp` `#chatbots` `#typescript`
 - [AxiVault Web3 &amp; MCP Security Toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) — Zero-dependency Python MCP server with 6 keyless local security tools: EVM and EIP-7702 bytecode disassembler, MCP tool-poisoning scanner, OSV+EPSS vulnerability gate, ERC-7802, OpenZeppelin Timelock, MetaMorpho vault, and x402 preflight auditors. — `★0` · `Python` · `MIT` · `#mcp` `#security` `#evm`
+- [Kunavo MCP](https://github.com/cooldk/kunavo-mcp) — List models and prices, submit image or video jobs, poll tasks by ID and inspect per-key usage over stdio or Streamable HTTP. Requires a Kunavo API key. Generation uses prepaid credit. — `★0` · `TypeScript` · `MIT` · `#mcp` `#media` `#video`
 - [Miak](https://github.com/miak-ai/miak) — GPU compute for AI agents, with a public receipt for every job. Built on Hedera. — `★0` · `Python` · `MIT` · `#mcp` `#gpu` `#compute`
 - [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) — Measure AI responses and retrieve NeoMundi observations through a local stdio server using a NeoMundi API key. — `★0` · `JavaScript` · `MIT` · `#mcp` `#observability` `#evaluation`
 - [NeuLume OCR MCP](https://github.com/neulume/neulume-ocr-mcp) — Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). — `★0` · `Python` · `#ocr` `#mcp` `#agent-skills`
@@ -481,4 +482,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **311** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **312** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_

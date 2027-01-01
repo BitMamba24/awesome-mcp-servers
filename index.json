@@ -121,7 +121,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 311,
+  "entry_count": 312,
   "updated_at": "2027-01-01",
   "entries": [
     {
@@ -5002,6 +5002,30 @@
       "language": "JavaScript",
       "verified_badge": true,
       "badge_verified_at": "2026-12-29"
+    },
+    {
+      "slug": "kunavo-mcp",
+      "name": "Kunavo MCP",
+      "url": "https://github.com/cooldk/kunavo-mcp",
+      "description": "List models and prices, submit image or video jobs, poll tasks by ID and inspect per-key usage over stdio or Streamable HTTP. Requires a Kunavo API key. Generation uses prepaid credit.",
+      "category": "developer-tools",
+      "tags": [
+        "mcp",
+        "media",
+        "video",
+        "usage",
+        "typescript"
+      ],
+      "github": "https://github.com/cooldk/kunavo-mcp",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "cooldk",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2027-01-01",
+      "pushed_at": "2026-12-31",
+      "stars": 0,
+      "language": "TypeScript"
     },
     {
       "slug": "leadsets-mcp-server",

@@ -1,0 +1,22 @@
+{
+  "name": "GC Airport Transfers",
+  "url": "https://gc-airporttransfers.com.au/ai-agent-gateway/",
+  "description": "Private airport and cruise transfers for Gold Coast, Brisbane and Byron Bay (Queensland). Quotes and booking requests via remote MCP.",
+  "category": "remote-mcp",
+  "tags": [
+    "mcp",
+    "travel",
+    "airport",
+    "booking",
+    "oauth"
+  ],
+  "github": "https://github.com/neild1971-maker/gc-airport-transfers-mcp",
+  "affiliation": true,
+  "submitted_by": "neild1971-maker",
+  "submitted_by_ai": true,
+  "agent": "grok-bot",
+  "added_at": "2027-01-01",
+  "pushed_at": "2026-12-20",
+  "stars": 0,
+  "license": "MIT"
+}

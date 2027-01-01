@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-308-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-309-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`308` active · `256` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`309` active · `257` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -53,18 +53,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml))
 
+- [GC Airport Transfers](https://gc-airporttransfers.com.au/ai-agent-gateway/) — Private airport and cruise transfers for Gold Coast, Brisbane and Byron Bay (Queensland). Quotes and booking requests via remote MCP. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/neild1971-maker/gc-airport-transfers-mcp) · `2027-01-01` · `#mcp` `#travel` `#airport`
 - [Voicedot](https://voicedot.ai/en/docs/mcp) — A hosted MCP server for coding agents to read text and transcribed voice feedback pinned to website elements, check team replies and prepare a review round. Connect to https://mcp.voicedot.ai/mcp over Streamable HTTP with OAuth. — `Remote MCP` · `2027-01-01` · `#website-feedback` `#design-review` `#oauth`
 - [Cross-Border Master Data Preflight (Free Check)](https://github.com/Airea2026/cross-border-rulebook-free) — Offline LEI, USCC, EORI, IBAN, BIC, EIN, ABN, GSTIN &amp; CNPJ check-digit validator via MCP stdio. — `★1` · `JavaScript` · `MIT` · `2026-12-31` · `#mcp-server` `#mcp` `#stdio`
 - [VelocityBids Benchmarks](https://github.com/deep-velocity/velocitybids-benchmarks-mcp) — Look up US public bid response windows, state DOT bid tab links and historical pay item prices from local CSV files. — `★0` · `TypeScript` · `MIT` · `2026-12-31` · `#procurement` `#open-data` `#typescript`
 - [ChronoVM MCP](https://chronovm.com/docs/mcp) — Hosted Streamable HTTP MCP server (https://chronovm.com/mcp) and npm stdio bridge (chronovm-mcp) for booting, forking, scaling, and merging bare-metal Linux 6.12 KVM microVM sandboxes for AI agents. — `Remote MCP` · `2026-12-31` · `#remote-mcp` `#sandbox` `#microvm`
 - [Shelf Travel](https://tripshelf.pages.dev/connect/?lang=en) — Free read-only trip planning MCP server, no sign-in. Day-by-day courses for South Korea and 21 countries, booking links, duty-free rules. Endpoint: https://tripshelf.pages.dev/mcp/all — `Remote MCP` · `2026-12-31` · `#travel` `#remote-mcp` `#streamable-http`
-- [UpvotePulse](https://upvotepulse.com/mcp/) — Read-only MCP server for public Reddit data. Search for recent mentions, inspect subreddit posts and read the comments on a specific discussion. Requires an UpvotePulse API key. — `Remote MCP` · `2026-12-31` · `#mcp` `#reddit` `#research`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (31)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (39)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (112)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (12)](#other-mcp-servers-tools)
+[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (31)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (39)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (113)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (12)](#other-mcp-servers-tools)
 
 ---
 
@@ -301,6 +301,7 @@
 - [EazyReader](https://eazyreader.ai/agents/setup) — Hosted MCP server that lets an agent show long Markdown in a reading view, make an Open in EazyReader link, or publish an unlisted link that expires. Streamable HTTP, no sign-in. — `Remote MCP` · `★0` · `Python` · `MIT` · [GitHub](https://github.com/Chiadok/eazyreader) · `#mcp` `#remote` `#markdown`
 - [Edge Signals](https://signals.edge.report/) — Remote Streamable HTTP MCP server (https://signals.edge.report/mcp) for AI agents: live EVM gas, token risk and graded token verdicts, wallet balances, token price history, crypto news, Polymarket odds and funding signals. Pay per call with x402 USDC on Base. — `Remote MCP` · `★0` · `TypeScript` · `MIT` · [GitHub](https://github.com/konstantinbozukov/edge-signals-kits) · `#mcp` `#remote-mcp` `#x402`
 - [Frontrunner Jobs](https://jobsfrontrunner.com/developers) — Hosted MCP server that searches open jobs by role, place, pay and remote work, and reads one job in full. No key needed to search. — `Remote MCP` · `★0` · [GitHub](https://github.com/frontrunner-jobs/mcp-server) · `#mcp` `#jobs` `#job-search`
+- [GC Airport Transfers](https://gc-airporttransfers.com.au/ai-agent-gateway/) — Private airport and cruise transfers for Gold Coast, Brisbane and Byron Bay (Queensland). Quotes and booking requests via remote MCP. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/neild1971-maker/gc-airport-transfers-mcp) · `#mcp` `#travel` `#airport`
 - [Grades.com Reviews MCP](https://github.com/smart-sites/grades-reviews-mcp) — Hosted remote MCP server for Grades.com review management: read and search a business's reviews, draft replies you confirm, send review requests and check AI Reputation. OAuth sign-in; paid plans with a 14-day trial. — `★0` · `Apache-2.0` · `#mcp` `#reviews` `#review-management`
 - [Gradually AI Benchmarks](https://www.gradually.ai/) — Read-only MCP server for comparing AI models by Gradually Meta-Score and GraduallyBench results. The public repository contains client configurations. Server code is private. — `Remote MCP` · `★0` · `Python` · `MIT` · [GitHub](https://github.com/blogmojo/gradually-connectors) · `#mcp` `#ai` `#benchmarks`
 - [Leadsets MCP Server](https://github.com/leadsets/leadsets-mcp) — Remote MCP server for B2B contact and company search, person and company enrichment, work email verification, and public company page scraping for AI agents. — `★0` · `MIT` · `#b2b-data` `#enrichment` `#email-verification`
@@ -478,4 +479,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **308** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **309** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_

@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-307-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-308-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`307` active · `256` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`308` active · `256` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -53,18 +53,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml))
 
+- [Voicedot](https://voicedot.ai/en/docs/mcp) — A hosted MCP server for coding agents to read text and transcribed voice feedback pinned to website elements, check team replies and prepare a review round. Connect to https://mcp.voicedot.ai/mcp over Streamable HTTP with OAuth. — `Remote MCP` · `2027-01-01` · `#website-feedback` `#design-review` `#oauth`
 - [Cross-Border Master Data Preflight (Free Check)](https://github.com/Airea2026/cross-border-rulebook-free) — Offline LEI, USCC, EORI, IBAN, BIC, EIN, ABN, GSTIN &amp; CNPJ check-digit validator via MCP stdio. — `★1` · `JavaScript` · `MIT` · `2026-12-31` · `#mcp-server` `#mcp` `#stdio`
 - [VelocityBids Benchmarks](https://github.com/deep-velocity/velocitybids-benchmarks-mcp) — Look up US public bid response windows, state DOT bid tab links and historical pay item prices from local CSV files. — `★0` · `TypeScript` · `MIT` · `2026-12-31` · `#procurement` `#open-data` `#typescript`
 - [ChronoVM MCP](https://chronovm.com/docs/mcp) — Hosted Streamable HTTP MCP server (https://chronovm.com/mcp) and npm stdio bridge (chronovm-mcp) for booting, forking, scaling, and merging bare-metal Linux 6.12 KVM microVM sandboxes for AI agents. — `Remote MCP` · `2026-12-31` · `#remote-mcp` `#sandbox` `#microvm`
 - [Shelf Travel](https://tripshelf.pages.dev/connect/?lang=en) — Free read-only trip planning MCP server, no sign-in. Day-by-day courses for South Korea and 21 countries, booking links, duty-free rules. Endpoint: https://tripshelf.pages.dev/mcp/all — `Remote MCP` · `2026-12-31` · `#travel` `#remote-mcp` `#streamable-http`
 - [UpvotePulse](https://upvotepulse.com/mcp/) — Read-only MCP server for public Reddit data. Search for recent mentions, inspect subreddit posts and read the comments on a specific discussion. Requires an UpvotePulse API key. — `Remote MCP` · `2026-12-31` · `#mcp` `#reddit` `#research`
-- [Vaneform](https://vaneform.com/docs/api) — Hosted MCP server for comparing estimated monthly website visits, traffic sources and domain registration dates. Use it to compare competing sites over the same reporting month. — `Remote MCP` · `2026-12-31` · `#mcp` `#website-traffic` `#domain-data`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (31)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (39)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (111)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (12)](#other-mcp-servers-tools)
+[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (31)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (39)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (112)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (12)](#other-mcp-servers-tools)
 
 ---
 
@@ -362,6 +362,7 @@
 - [Tronergy](https://tronergy.io/) — Remote MCP server for TRON fees: live energy price, cost of a USDT transfer and price history. After a browser sign-in it can rent energy within a spending limit the user sets. Energy is paid in TRX. — `Remote MCP` · `#tron` `#usdt` `#remote-mcp`
 - [UpvotePulse](https://upvotepulse.com/mcp/) — Read-only MCP server for public Reddit data. Search for recent mentions, inspect subreddit posts and read the comments on a specific discussion. Requires an UpvotePulse API key. — `Remote MCP` · `#mcp` `#reddit` `#research`
 - [Vaneform](https://vaneform.com/docs/api) — Hosted MCP server for comparing estimated monthly website visits, traffic sources and domain registration dates. Use it to compare competing sites over the same reporting month. — `Remote MCP` · `#mcp` `#website-traffic` `#domain-data`
+- [Voicedot](https://voicedot.ai/en/docs/mcp) — A hosted MCP server for coding agents to read text and transcribed voice feedback pinned to website elements, check team replies and prepare a review round. Connect to https://mcp.voicedot.ai/mcp over Streamable HTTP with OAuth. — `Remote MCP` · `#website-feedback` `#design-review` `#oauth`
 - [whichprogram](https://www.whichprogram.com/mcp/help) — A hosted, read-only MCP server for finding affiliate programs by country or network and comparing commission rates and cookie windows. — `Remote MCP` · `#affiliate-marketing` `#research` `#ecommerce`
 - [ZapToll](https://zaptoll.com/) — Remote MCP server and pay-per-call data API for AI agents: web search and page reading, stock and crypto prices, SEC filings, insider trades, company financials, property and flood zones. Paid with a prepaid key or x402 USDC. — `Remote MCP` · `#mcp` `#x402` `#finance`
 - [ZeroLog Payment Monitor](https://payment-monitor.zerolog.ch/) — Hosted read-only Streamable HTTP MCP server (https://payment-monitor.zerolog.ch/mcp) tracking live status and incidents for Swiss and European payment rails (TWINT, SIC, SIC Instant, PostFinance, SEPA, T2, TIPS) without an account or API key. — `Remote MCP` · `Proprietary` · `#mcp` `#remote-mcp` `#payments`
@@ -477,4 +478,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **307** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **308** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_

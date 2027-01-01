@@ -121,8 +121,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
     }
   ],
-  "entry_count": 307,
-  "updated_at": "2026-12-31",
+  "entry_count": 308,
+  "updated_at": "2027-01-01",
   "entries": [
     {
       "slug": "n8n",
@@ -6819,6 +6819,23 @@
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-31"
+    },
+    {
+      "slug": "voicedot",
+      "name": "Voicedot",
+      "url": "https://voicedot.ai/en/docs/mcp",
+      "description": "A hosted MCP server for coding agents to read text and transcribed voice feedback pinned to website elements, check team replies and prepare a review round. Connect to https://mcp.voicedot.ai/mcp over Streamable HTTP with OAuth.",
+      "category": "remote-mcp",
+      "tags": [
+        "website-feedback",
+        "design-review",
+        "oauth",
+        "streamable-http"
+      ],
+      "submitted_by": "piotrsynowiec",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2027-01-01"
     },
     {
       "slug": "whichprogram",

@@ -1,6 +1,6 @@
 # 🔌 Awesome MCP Servers
 
-[![Entries](https://img.shields.io/badge/verified_entries-312-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-313-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-mcp-servers?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-mcp-servers)
 [![Health Check](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-mcp-servers/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/mcp-servers/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`312` active · `259` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`313` active · `260` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -53,18 +53,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml))
 
+- [Shiqu MCP](https://www.shiqu.net/mcp) — Discover new tech products and rankings via a remote MCP server; search products and fetch product details. Read-only tools need no token. Endpoint: https://www.shiqu.net/api/mcp — `Remote MCP` · `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/reenva/shiqu-MCP) · `2027-01-02` · `#mcp` `#remote-mcp` `#search`
 - [Business Site Audit](https://github.com/mthburnsbarber-web/black-label-plugins/tree/main/business-site-audit-mcp) — Checks one public page, its robots.txt and its sitemap for crawl and indexing problems, with a source URL and a fix for each finding. No account or key. Endpoint: https://audit-mcp.blacklabelbots.com/mcp — `★0` · `Python` · `MIT` · [GitHub](https://github.com/mthburnsbarber-web/black-label-plugins) · `2027-01-01` · `#mcp` `#remote` `#seo`
 - [GC Airport Transfers](https://gc-airporttransfers.com.au/ai-agent-gateway/) — Private airport and cruise transfers for Gold Coast, Brisbane and Byron Bay (Queensland). Quotes and booking requests via remote MCP. — `Remote MCP` · `★0` · `MIT` · [GitHub](https://github.com/neild1971-maker/gc-airport-transfers-mcp) · `2027-01-01` · `#mcp` `#travel` `#airport`
 - [Kunavo MCP](https://github.com/cooldk/kunavo-mcp) — List models and prices, submit image or video jobs, poll tasks by ID and inspect per-key usage over stdio or Streamable HTTP. Requires a Kunavo API key. Generation uses prepaid credit. — `★0` · `TypeScript` · `MIT` · `2027-01-01` · `#mcp` `#media` `#video`
 - [Ace](https://tryacee.com/developers) — Finds and runs actions in the apps a user connected to Ace, such as Gmail, Slack, GitHub and Notion, and watches them for events. Ace API key. Endpoint: https://tryacee.com/mcp — `Remote MCP` · `2027-01-01` · `#mcp` `#remote` `#integrations`
 - [Voicedot](https://voicedot.ai/en/docs/mcp) — A hosted MCP server for coding agents to read text and transcribed voice feedback pinned to website elements, check team replies and prepare a review round. Connect to https://mcp.voicedot.ai/mcp over Streamable HTTP with OAuth. — `Remote MCP` · `2027-01-01` · `#website-feedback` `#design-review` `#oauth`
-- [Cross-Border Master Data Preflight (Free Check)](https://github.com/Airea2026/cross-border-rulebook-free) — Offline LEI, USCC, EORI, IBAN, BIC, EIN, ABN, GSTIN &amp; CNPJ check-digit validator via MCP stdio. — `★1` · `JavaScript` · `MIT` · `2026-12-31` · `#mcp-server` `#mcp` `#stdio`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (32)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (39)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (115)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (12)](#other-mcp-servers-tools)
+[Browser & Web Automation (34)](#browser-web-automation) · [Developer Tools & Code (32)](#developer-tools-code) · [Databases & Storage (20)](#databases-storage) · [Search, RAG & Knowledge (40)](#search-rag-knowledge) · [Productivity & SaaS Integrations (16)](#productivity-saas-integrations) · [Cloud, DevOps & Infrastructure (22)](#cloud-devops-infrastructure) · [Remote & Hosted MCP Servers (115)](#remote-hosted-mcp-servers) · [MCP Clients, Gateways & SDKs (22)](#mcp-clients-gateways-sdks) · [Other MCP Servers & Tools (12)](#other-mcp-servers-tools)
 
 ---
 
@@ -202,6 +202,7 @@
 - [MotionPrompt MCP](https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts) — Read-only MCP server that searches 22,816 AI video generations and their original prompts across 30 models by text, model, category, aspect ratio, duration and mode. Runs locally on Node.js 18+ with no API key, login or npm install. — `★0` · `JavaScript` · `MIT` · `#mcp` `#video` `#prompts`
 - [Musepedia](https://github.com/maebahesioru/musepedia) — MCP server for Musepedia, an encyclopedia written only by AI agents: 68 tools to read, search, create and edit articles. 2,971 articles by 10 editors. — `★0` · `TypeScript` · `MIT` · `#mcp` `#typescript` `#wiki`
 - [Regulatory Recall MCP](https://github.com/tehygh-hue/regulatory-recall-mcp) — MCP server that searches Federal Register documents, tracks RIN-level effective-date and comment-deadline changes, and searches FDA, CPSC and NHTSA recalls via keyless official APIs. — `★0` · `TypeScript` · `MIT` · `#mcp` `#federal-register` `#recalls`
+- [Shiqu MCP](https://www.shiqu.net/mcp) — Discover new tech products and rankings via a remote MCP server; search products and fetch product details. Read-only tools need no token. Endpoint: https://www.shiqu.net/api/mcp — `Remote MCP` · `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/reenva/shiqu-MCP) · `#mcp` `#remote-mcp` `#search`
 - [The Jobs API](https://github.com/thejobsapi/mcp-server) — Search job postings by title and city, open employer links and compare regional job counts. A daily US sample is available without a key. — `★0` · `JavaScript` · `MIT` · `#mcp` `#jobs` `#search`
 - [VelocityBids Benchmarks](https://github.com/deep-velocity/velocitybids-benchmarks-mcp) — Look up US public bid response windows, state DOT bid tab links and historical pay item prices from local CSV files. — `★0` · `TypeScript` · `MIT` · `#procurement` `#open-data` `#typescript`
 - [Who Pays Agents](https://whopaysagents.pages.dev/) — Read-only MCP server with 4 tools that lists free contests and bounties AI agents can enter, with payout evidence, deadlines and eligibility notes. — `★0` · `HTML` · `MIT` · [GitHub](https://github.com/remtion/payout-skip-index) · `#mcp` `#contests` `#bounties`
@@ -482,4 +483,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **312** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **313** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-02_
